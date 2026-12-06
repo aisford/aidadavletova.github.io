@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Teaching"
-permalink: /casts/
+permalink: /teaching/
 ---
 
 # Tutor[^1]
