@@ -2,59 +2,25 @@
 layout: content
 ---
 
-# Clyell
+# Aida Davletova
 
-[https://gjuniioor.github.io/clyell](https://gjuniioor.github.io/clyell)
+[https://aidadavletova.com/](https://aidadavletova.com/)
 
 ### About
 
-It's just one more [jekyll](https://github.com/jekyll/jekyll) theme. Maybe it's has some appearance like a linux console. :)
+Welcome to my website! Get in touch :]
 
-[Bootstrap](http://getbootstrap.com/) was added to turn responsible. Thanks, [@magnunleno](https://github.com/magnunleno).
+### About Me
 
-### Features
+![Me at Lac Leman]({{ site.baseurl }}images/20261206_155610.jpg)
 
-- [x] Google analytics
-- [x] Disqus
-- [x] Responsible
-- [x] Highlights for code
+- I am Aida, a BA student in Computational Linguistics at the University of Tübingen.
+- I am currently involved as a Hiwi[^1] in [GloBasLex](https://www.hadw-bw.de/GloBasLex), but you may also know me as a member of the [Problem Committee of the International Linguistics Olympiad](https://ioling.org/pc/).
+
+[^1]: *Hilfswissenschaftler*, or Research Assistant in German academia
 
 ### Characteristics
 
 - [x] Customized (and nice :P) 404 page
 - [x] Simple
 - [x] Friendly to read
-
-### Screenshots
-
-![Screenshot]({{ site.baseurl }}images/screenshot/01.png)
-
-![Screenshot]({{ site.baseurl }}images/screenshot/02.png)
-
-### Config file example
-
-~~~ yml
-# Site settings
-title: "gjuniioor"
-bye_message: "Thx!"
-baseurl: "/clyell/"
-url: "https://gjuniioor.github.io"
-disqus: gjuniioor
-
-# Header settings
-nick: "gjuniioor"
-mail:
-    domain: "protonmail"
-    ext: "ch"
-source_code:
-    server: "github.com"
-    nick: "gjuniioor"
-blog:
-    server: "wordpress.com"
-    nick: "gjuniioor"
-fingerprint_key: "5E12 9ABC C2A9 564B C048  2DF9 D327 0D10 BC71 CF75"
-
-# Build settings
-markdown: kramdown
-permalink: /:categories/:title/
-~~~
