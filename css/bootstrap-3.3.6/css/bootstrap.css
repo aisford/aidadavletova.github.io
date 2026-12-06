@@ -1123,8 +1123,8 @@ img {
 }
 
 img[src*="20261206_155610.jpg"] {
-  width: 80px !important;
-  max-width: 100%;
+  width: 200px !important;
+  max-width: 80%;
   height: auto;
 }
 
