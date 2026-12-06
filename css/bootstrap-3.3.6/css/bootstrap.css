@@ -229,7 +229,9 @@ th {
     max-width: 100%;
   }
 
+  /**
   img[alt="Me at Lac Leman"] { max-width: 60%; }
+  */
 
   p,
   h2,
@@ -1080,7 +1082,7 @@ th {
           box-sizing: border-box;
 }
 html {
-  font-size: 15px;
+  font-size: 10px;
 
   -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
 }
