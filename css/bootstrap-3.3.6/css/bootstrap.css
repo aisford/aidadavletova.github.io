@@ -1121,6 +1121,13 @@ figure {
 img {
   vertical-align: middle;
 }
+
+img[src*="20261206_155610"] {
+  width: 100px !important;
+  max-width: 100%;
+  height: auto;
+}
+
 .img-responsive,
 .thumbnail > img,
 .thumbnail a > img,
