@@ -2,15 +2,8 @@
 layout: content
 ---
 
-# Aida Davletova
 
-[https://aidadavletova.com/](https://aidadavletova.com/)
-
-### About
-
-Welcome to my website! Get in touch :]
-
-### About Me
+### Welcome :]
 
 ![Me at Lac Leman]({{ site.baseurl }}images/20261206_155610.jpg)
 
