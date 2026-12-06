@@ -1122,10 +1122,9 @@ img {
   vertical-align: middle;
 }
 
-img[src*="20261206_155610.jpg"] {
-  width: 200px !important;
-  max-width: 80%;
-  height: auto;
+img[src*="20261206_155610"] {
+    width: 100px;
+    margin-left: 0;
 }
 
 .img-responsive,

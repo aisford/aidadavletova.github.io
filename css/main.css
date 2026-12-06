@@ -94,6 +94,12 @@ img {
     -moz-border-radius: 3px;
     border-radius: 3px;
 }
+
+img[src*="20261206_155610"] {
+    width: 100px;
+    margin-left: 0;
+}
+
 iframe {
     width: 750px;
     height: 400px;
