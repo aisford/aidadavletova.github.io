@@ -3,5 +3,13 @@ baseurl: "/aidadavletova.github.io/"
 url: "https://aisford.github.io"
 description: Get in touch! :]
 
+nick: "aida.davletova"
+mail:
+  domain: "student.uni-tuebingen"
+  ext: "de"
+source_code:
+  server: "github.com"
+  nick: "aisford"
+
 markdown: kramdown
 permalink: /:year/:month/:day/:title/
