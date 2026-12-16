@@ -5,7 +5,8 @@ layout: content
 
 #### Welcome :]
 
-![photo]({{ site.baseurl }}images/20261206_155610.jpg)
+![photo](/images/20261206_155610.jpg)
+<br>
 *Me at Lac Leman, Lausanne, in November 2025*
 
 - I am Aida, a BA student in Computational Linguistics at the University of Tübingen.
