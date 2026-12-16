@@ -7,7 +7,7 @@ layout: content
 
 ![photo](/images/20261206_155610.jpg)
 <br><br>
-*Me at Lac Leman, Lausanne, in November 2025*
+*At Lac Leman, Lausanne, in November 2025*
 
 #### About me
 
